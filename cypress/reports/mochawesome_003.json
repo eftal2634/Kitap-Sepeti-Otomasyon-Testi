@@ -1,0 +1,259 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 8,
+    "passes": 3,
+    "pending": 0,
+    "failures": 5,
+    "start": "2025-09-29T22:30:36.479Z",
+    "end": "2025-09-29T22:34:08.468Z",
+    "duration": 211989,
+    "testsRegistered": 8,
+    "passPercent": 37.5,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "f1289cd6-034f-46d8-8249-66105a1262fc",
+      "title": "",
+      "fullFile": "cypress\\e2e\\proje1\\odemevesiparisonayi.cy.js",
+      "file": "cypress\\e2e\\proje1\\odemevesiparisonayi.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "837fe043-f45b-40b5-ad34-2ca3d6f33553",
+          "title": "odeme ve siparis onayi",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "tc01 - Adres bilgileri sayfasina yönlendirilebilirlik",
+              "fullTitle": "odeme ve siparis onayi tc01 - Adres bilgileri sayfasina yönlendirilebilirlik",
+              "timedOut": null,
+              "duration": 34824,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('.col-7 > .btn > span').click();\ncy.url().should('include', '/odeme');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: expected 'https://www.kitapsepeti.com/order/payment' to include '/odeme'",
+                "estack": "AssertionError: Timed out retrying after 4000ms: expected 'https://www.kitapsepeti.com/order/payment' to include '/odeme'\n    at Context.eval (webpack://proje-kitapsepeti/./cypress/e2e/proje1/odemevesiparisonayi.cy.js:29:13)",
+                "diff": null
+              },
+              "uuid": "5243b767-f182-441c-8555-43e92dea3252",
+              "parentUUID": "837fe043-f45b-40b5-ad34-2ca3d6f33553",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc02 - Kargo secenekleri görüntülenebilir olmalı",
+              "fullTitle": "odeme ve siparis onayi tc02 - Kargo secenekleri görüntülenebilir olmalı",
+              "timedOut": null,
+              "duration": 22203,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('.col-7 > .btn > span').click();\ncy.contains('PTT Kargo').should(\"be.visible\");\ncy.contains('DHL').should(\"be.visible\");",
+              "err": {},
+              "uuid": "02b23483-0253-4a63-b6bd-faeb75c9b10a",
+              "parentUUID": "837fe043-f45b-40b5-ad34-2ca3d6f33553",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc03 - PTT Kargo default seçili olmalı",
+              "fullTitle": "odeme ve siparis onayi tc03 - PTT Kargo default seçili olmalı",
+              "timedOut": null,
+              "duration": 24384,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('.col-7 > .btn > span').click();\ncy.get('input[type=\"radio\"][value=\"Ptt Kargo\"]').should('be.checked');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `input[type=\"radio\"][value=\"Ptt Kargo\"]`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `input[type=\"radio\"][value=\"Ptt Kargo\"]`, but never found it.\n    at Context.eval (webpack://proje-kitapsepeti/./cypress/e2e/proje1/odemevesiparisonayi.cy.js:40:53)",
+                "diff": null
+              },
+              "uuid": "77282fbb-2de0-4127-8d7d-f884e2591643",
+              "parentUUID": "837fe043-f45b-40b5-ad34-2ca3d6f33553",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc04 - Promosyon alanı görünür olmalı",
+              "fullTitle": "odeme ve siparis onayi tc04 - Promosyon alanı görünür olmalı",
+              "timedOut": null,
+              "duration": 26161,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('.col-7 > .btn > span').click();\ncy.get('.css-gxyldq-MarkUpWrapper-MarkUpWrapper > img').should(\"be.visible\");\ncy.get('.css-e5xcfk-MarkUpWrapper > span').should(\"be.visible\");",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.css-gxyldq-MarkUpWrapper-MarkUpWrapper > img`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.css-gxyldq-MarkUpWrapper-MarkUpWrapper > img`, but never found it.\n    at Context.eval (webpack://proje-kitapsepeti/./cypress/e2e/proje1/odemevesiparisonayi.cy.js:45:60)",
+                "diff": null
+              },
+              "uuid": "5f4de6bd-3bdc-49b2-88e9-ba4c6d299c27",
+              "parentUUID": "837fe043-f45b-40b5-ad34-2ca3d6f33553",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc05 - Ödeme alanı form elemanları görünür olmalı",
+              "fullTitle": "odeme ve siparis onayi tc05 - Ödeme alanı form elemanları görünür olmalı",
+              "timedOut": null,
+              "duration": 28443,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('.col-7 > .btn > span').click();\ncy.get('.css-e5xcfk-MarkUpWrapper > span').click();\ncy.get('[name=\"cardHolderName\"]').should(\"be.visible\");\ncy.get('#ccnumber').should(\"be.visible\");\ncy.get('#ccexp').should(\"be.visible\");\ncy.get('#cccvc').should(\"be.visible\");",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.css-e5xcfk-MarkUpWrapper > span`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.css-e5xcfk-MarkUpWrapper > span`, but never found it.\n    at Context.eval (webpack://proje-kitapsepeti/./cypress/e2e/proje1/odemevesiparisonayi.cy.js:51:7)",
+                "diff": null
+              },
+              "uuid": "e3759260-6770-4678-894e-7cf4e3eb84a0",
+              "parentUUID": "837fe043-f45b-40b5-ad34-2ca3d6f33553",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc06 - Kredi kartı bilgileri girilebilir olmalı",
+              "fullTitle": "odeme ve siparis onayi tc06 - Kredi kartı bilgileri girilebilir olmalı",
+              "timedOut": null,
+              "duration": 33256,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('.col-7 > .btn > span').click();\ncy.get('.css-e5xcfk-MarkUpWrapper > span').click();\ncy.get('[name=\"cardHolderName\"]').type(\"Ezel Kutlu\");\ncy.get('#ccnumber').type('4039980049849979');\ncy.get('#ccexp').type(\"06/2027\");\ncy.get('#cccvc').type(281);",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.col-7 > .btn > span`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.col-7 > .btn > span`, but never found it.\n    at Context.eval (webpack://proje-kitapsepeti/./cypress/e2e/proje1/odemevesiparisonayi.cy.js:59:7)",
+                "diff": null
+              },
+              "uuid": "eb2e37d1-e736-4db1-bbe7-ff81aff76bf3",
+              "parentUUID": "837fe043-f45b-40b5-ad34-2ca3d6f33553",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc07 - (AC07 içeriği belirtilmemiş)",
+              "fullTitle": "odeme ve siparis onayi tc07 - (AC07 içeriği belirtilmemiş)",
+              "timedOut": null,
+              "duration": 19418,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// AC07 test içeriği yok — buraya eklersen tamamlarım",
+              "err": {},
+              "uuid": "4d291501-0c51-40b6-b618-e4f9c819ea06",
+              "parentUUID": "837fe043-f45b-40b5-ad34-2ca3d6f33553",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc08 - Sipariş özeti görünür olmalı",
+              "fullTitle": "odeme ve siparis onayi tc08 - Sipariş özeti görünür olmalı",
+              "timedOut": null,
+              "duration": 21999,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('.col-7 > .btn > span').click();\ncy.get('.order-rightbar-sticky').should(\"be.visible\");",
+              "err": {},
+              "uuid": "02a314e3-fc06-41c0-8e97-5c43509e3045",
+              "parentUUID": "837fe043-f45b-40b5-ad34-2ca3d6f33553",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "02b23483-0253-4a63-b6bd-faeb75c9b10a",
+            "4d291501-0c51-40b6-b618-e4f9c819ea06",
+            "02a314e3-fc06-41c0-8e97-5c43509e3045"
+          ],
+          "failures": [
+            "5243b767-f182-441c-8555-43e92dea3252",
+            "77282fbb-2de0-4127-8d7d-f884e2591643",
+            "5f4de6bd-3bdc-49b2-88e9-ba4c6d299c27",
+            "e3759260-6770-4678-894e-7cf4e3eb84a0",
+            "eb2e37d1-e736-4db1-bbe7-ff81aff76bf3"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 210688,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.0"
+    }
+  }
+}

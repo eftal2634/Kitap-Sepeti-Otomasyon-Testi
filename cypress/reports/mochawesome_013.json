@@ -1,0 +1,181 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 5,
+    "passes": 5,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-09-29T22:51:09.925Z",
+    "end": "2025-09-29T22:52:24.279Z",
+    "duration": 74354,
+    "testsRegistered": 5,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "84213e62-92f6-449c-ad5e-47d4035aa442",
+      "title": "",
+      "fullFile": "cypress\\e2e\\proje1\\urundetayisayfasipom.cy.js",
+      "file": "cypress\\e2e\\proje1\\urundetayisayfasipom.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "8db96fc1-2bb9-4553-920f-64962fc86be5",
+          "title": "urun detayi sayfasi",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "tc01_urun ismine tiklayinca detay sayfasina yonlendirilebilirlik",
+              "fullTitle": "urun detayi sayfasi tc01_urun ismine tiklayinca detay sayfasina yonlendirilebilirlik",
+              "timedOut": null,
+              "duration": 15830,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.fixture('urundetayisayfasi').then(expected => {\n  _urundetayisayfasi.default.navigateUrl();\n  _urundetayisayfasi.default.girislinkeposta();\n  _urundetayisayfasi.default.popupgorunmesi();\n  _urundetayisayfasi.default.fieldeposta(expected.eposta);\n  _urundetayisayfasi.default.fieldsifre(expected.sifre);\n  _urundetayisayfasi.default.fieldgirissyap();\n  _urundetayisayfasi.default.urunetikla();\n});",
+              "err": {},
+              "uuid": "fcf18fc8-cb12-4ac2-a497-7d33ac46fc45",
+              "parentUUID": "8db96fc1-2bb9-4553-920f-64962fc86be5",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc02_tiklanan urunde urunun bilgilerinin gorunebilirligi",
+              "fullTitle": "urun detayi sayfasi tc02_tiklanan urunde urunun bilgilerinin gorunebilirligi",
+              "timedOut": null,
+              "duration": 6984,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.fixture('urundetayisayfasi').then(expected => {\n  _urundetayisayfasi.default.navigateUrl();\n  _urundetayisayfasi.default.girislinkeposta();\n  _urundetayisayfasi.default.popupgorunmesi();\n  _urundetayisayfasi.default.fieldeposta(expected.eposta);\n  _urundetayisayfasi.default.fieldsifre(expected.sifre);\n  _urundetayisayfasi.default.fieldgirissyap();\n  _urundetayisayfasi.default.urunetikla();\n  _urundetayisayfasi.default.urununadi();\n  _urundetayisayfasi.default.urunyazari();\n  _urundetayisayfasi.default.urunyayinevi();\n  _urundetayisayfasi.default.urunyayinevi();\n});",
+              "err": {},
+              "uuid": "62433144-dd83-4a8d-84d6-c623611b95d4",
+              "parentUUID": "8db96fc1-2bb9-4553-920f-64962fc86be5",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc03_urun hakkinda bilgiler bolumunde detay bilgilerin yer alabilirligi",
+              "fullTitle": "urun detayi sayfasi tc03_urun hakkinda bilgiler bolumunde detay bilgilerin yer alabilirligi",
+              "timedOut": null,
+              "duration": 6928,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.fixture('urundetayisayfasi').then(expected => {\n  _urundetayisayfasi.default.navigateUrl();\n  _urundetayisayfasi.default.girislinkeposta();\n  _urundetayisayfasi.default.popupgorunmesi();\n  _urundetayisayfasi.default.fieldeposta(expected.eposta);\n  _urundetayisayfasi.default.fieldsifre(expected.sifre);\n  _urundetayisayfasi.default.fieldgirissyap();\n  _urundetayisayfasi.default.urunetikla();\n  _urundetayisayfasi.default.urunisbn();\n  _urundetayisayfasi.default.urunsayfasayisi();\n  _urundetayisayfasi.default.urunkagittipi();\n  _urundetayisayfasi.default.urunbasimyili();\n});",
+              "err": {},
+              "uuid": "2e5674e2-b656-4705-be06-db7b8e07f178",
+              "parentUUID": "8db96fc1-2bb9-4553-920f-64962fc86be5",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc04_sepete ekle butonunun bulunabilirligi",
+              "fullTitle": "urun detayi sayfasi tc04_sepete ekle butonunun bulunabilirligi",
+              "timedOut": null,
+              "duration": 38678,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.fixture('urundetayisayfasi').then(expected => {\n  _urundetayisayfasi.default.navigateUrl();\n  _urundetayisayfasi.default.girislinkeposta();\n  _urundetayisayfasi.default.popupgorunmesi();\n  _urundetayisayfasi.default.fieldeposta(expected.eposta);\n  _urundetayisayfasi.default.fieldsifre(expected.sifre);\n  _urundetayisayfasi.default.fieldgirissyap();\n  _urundetayisayfasi.default.urunetikla();\n  _urundetayisayfasi.default.sepeteekle();\n});",
+              "err": {},
+              "uuid": "d22f3e62-8817-496a-a9ce-243f56c3eac2",
+              "parentUUID": "8db96fc1-2bb9-4553-920f-64962fc86be5",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc05_urun sepete eklenince onay mesajinin ekranda goruntulenebilirligi",
+              "fullTitle": "urun detayi sayfasi tc05_urun sepete eklenince onay mesajinin ekranda goruntulenebilirligi",
+              "timedOut": null,
+              "duration": 5686,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.fixture('urundetayisayfasi').then(expected => {\n  _urundetayisayfasi.default.navigateUrl();\n  _urundetayisayfasi.default.girislinkeposta();\n  _urundetayisayfasi.default.popupgorunmesi();\n  _urundetayisayfasi.default.fieldeposta(expected.eposta);\n  _urundetayisayfasi.default.fieldsifre(expected.sifre);\n  _urundetayisayfasi.default.fieldgirissyap();\n});",
+              "err": {},
+              "uuid": "66b492c6-31de-4f8f-895e-3421b6a69189",
+              "parentUUID": "8db96fc1-2bb9-4553-920f-64962fc86be5",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "fcf18fc8-cb12-4ac2-a497-7d33ac46fc45",
+            "62433144-dd83-4a8d-84d6-c623611b95d4",
+            "2e5674e2-b656-4705-be06-db7b8e07f178",
+            "d22f3e62-8817-496a-a9ce-243f56c3eac2",
+            "66b492c6-31de-4f8f-895e-3421b6a69189"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 74106,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.0"
+    }
+  }
+}

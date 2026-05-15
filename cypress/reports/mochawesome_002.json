@@ -1,0 +1,200 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 6,
+    "passes": 6,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-09-29T22:28:07.475Z",
+    "end": "2025-09-29T22:30:34.131Z",
+    "duration": 146656,
+    "testsRegistered": 6,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "2ed54514-23e5-465b-ad24-43e282b51dab",
+      "title": "",
+      "fullFile": "cypress\\e2e\\proje1\\misafirolaraksatınalma.cy.js",
+      "file": "cypress\\e2e\\proje1\\misafirolaraksatınalma.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "b27a2f4b-71da-4503-8e3a-299a928e43c6",
+          "title": "misafir olarak işleme devam edilebilirlik",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "tc01-kullanicinin giris sayfasina yonlendirilebilirligi",
+              "fullTitle": "misafir olarak işleme devam edilebilirlik tc01-kullanicinin giris sayfasina yonlendirilebilirligi",
+              "timedOut": null,
+              "duration": 39457,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://www.kitapsepeti.com/');\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('#product-title-5055583231').click();\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('#addToCartBtn').click();\ncy.get('#cart-popup-continue-shopping').click();\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('.active > .fw-bold').should(\"be.visible\"); //kullanici uye girisi sayfasina yonlendirildi.",
+              "err": {},
+              "uuid": "2c8d74dd-820e-4e35-9370-a443075beba6",
+              "parentUUID": "b27a2f4b-71da-4503-8e3a-299a928e43c6",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc02-uye olmadan devam et butonunun bulunabilirligi",
+              "fullTitle": "misafir olarak işleme devam edilebilirlik tc02-uye olmadan devam et butonunun bulunabilirligi",
+              "timedOut": null,
+              "duration": 20369,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://www.kitapsepeti.com/');\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('#product-title-5055583231').click();\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('#addToCartBtn').click();\ncy.get('#cart-popup-continue-shopping').click();\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('.active > .fw-bold').should(\"be.visible\"); //kullanici uye girisi sayfasina yonlendirildi.\ncy.get('#membership-form-131 > .w-100').should(\"be.visible\"); //uye olmadan devam et butonu bulunması",
+              "err": {},
+              "uuid": "fd4428ea-cca8-4b33-a15a-9886f7dad483",
+              "parentUUID": "b27a2f4b-71da-4503-8e3a-299a928e43c6",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc03-uye olmadan devam et butonuna tıklanabilirlik",
+              "fullTitle": "misafir olarak işleme devam edilebilirlik tc03-uye olmadan devam et butonuna tıklanabilirlik",
+              "timedOut": null,
+              "duration": 12819,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://www.kitapsepeti.com/');\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('#product-title-5055583231').click();\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('#addToCartBtn').click();\ncy.get('#cart-popup-continue-shopping').click();\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('.active > .fw-bold').should(\"be.visible\"); //kullanici uye girisi sayfasina yonlendirildi.\ncy.get('#membership-form-131 > .w-100').should(\"be.visible\").click(); //uye olmadan devam et butonuna tiklanabilirlik\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');",
+              "err": {},
+              "uuid": "f741d723-44e8-48cc-9698-6539c08d2458",
+              "parentUUID": "b27a2f4b-71da-4503-8e3a-299a928e43c6",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc04-adres bilgilerinde gerekli alanlarin bulunabilirligi",
+              "fullTitle": "misafir olarak işleme devam edilebilirlik tc04-adres bilgilerinde gerekli alanlarin bulunabilirligi",
+              "timedOut": null,
+              "duration": 19688,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://www.kitapsepeti.com/');\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('#product-title-5055583231').click();\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('#addToCartBtn').click();\ncy.get('#cart-popup-continue-shopping').click();\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('.active > .fw-bold').should(\"be.visible\"); //kullanici uye girisi sayfasina yonlendirildi.\ncy.get('#membership-form-131 > .w-100').should(\"be.visible\").click(); //uye olmadan devam et butonuna tiklanabilirlik\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('[name=\"email\"]').should(\"be.visible\");\ncy.get('[name=\"fullname\"]').should(\"be.visible\");\ncy.get('[name=\"city_code\"]').should(\"be.visible\");\ncy.get('[name=\"town\"]').should(\"be.visible\");\ncy.get('[name=\"district\"]').should(\"be.visible\");\ncy.get('[name=\"address\"]').should(\"be.visible\");\ncy.get('[name=\"mobile_phone\"]').should(\"be.visible\");",
+              "err": {},
+              "uuid": "6756cd4f-30b4-48e9-945b-d3b5c22f7e5f",
+              "parentUUID": "b27a2f4b-71da-4503-8e3a-299a928e43c6",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc05-ad soyad yazmadan devam et butonuna basilabilirlik",
+              "fullTitle": "misafir olarak işleme devam edilebilirlik tc05-ad soyad yazmadan devam et butonuna basilabilirlik",
+              "timedOut": null,
+              "duration": 19827,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://www.kitapsepeti.com/');\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('#product-title-5055583231').click();\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('#addToCartBtn').click();\ncy.get('#cart-popup-continue-shopping').click();\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('.active > .fw-bold').should(\"be.visible\"); //kullanici uye girisi sayfasina yonlendirildi.\ncy.get('#membership-form-131 > .w-100').should(\"be.visible\").click(); //uye olmadan devam et butonuna tiklanabilirlik\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('.col-12 > .btn > span').click(); //kırmızı renk olmasına kontrol et unutma",
+              "err": {},
+              "uuid": "e26b2182-20c3-446f-b2ee-4f4a9e9a57ea",
+              "parentUUID": "b27a2f4b-71da-4503-8e3a-299a928e43c6",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc06-zorunlu alanlarin gecerli bilgilerle doldurulabilirligi",
+              "fullTitle": "misafir olarak işleme devam edilebilirlik tc06-zorunlu alanlarin gecerli bilgilerle doldurulabilirligi",
+              "timedOut": null,
+              "duration": 34019,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://www.kitapsepeti.com/');\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('#product-title-5055583231').click();\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('#addToCartBtn').click();\ncy.get('#cart-popup-continue-shopping').click();\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('.active > .fw-bold').should(\"be.visible\"); //kullanici uye girisi sayfasina yonlendirildi.\ncy.get('#membership-form-131 > .w-100').should(\"be.visible\").click(); //uye olmadan devam et butonuna tiklanabilirlik\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('[name=\"email\"]').click().type('keezz12@gmail.com');\ncy.get('[name=\"fullname\"]').click().type('Deniz Kumsal');\ncy.get('[name=\"city_code\"]').select('Eskişehir');\ncy.get('[name=\"town_code\"]').select('Odunpazarı');\ncy.get('[name=\"district_code\"]').select('BÜYÜKDERE MAH');\n// cy.get('[name=\"town\"]').click().type('Odunpazarı');\n// cy.get('[name=\"district\"]').click().type('Büyükdere')\ncy.get('[name=\"address\"]').click().type('Büyükdere mah.cesmekaya sok.Dorukay Konutları');\ncy.get('[name=\"mobile_phone\"]').click().type('05061141624');\ncy.get('.col-12 > .btn').click();",
+              "err": {},
+              "uuid": "4a448b55-3953-40e6-aa26-c06635f7d138",
+              "parentUUID": "b27a2f4b-71da-4503-8e3a-299a928e43c6",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "2c8d74dd-820e-4e35-9370-a443075beba6",
+            "fd4428ea-cca8-4b33-a15a-9886f7dad483",
+            "f741d723-44e8-48cc-9698-6539c08d2458",
+            "6756cd4f-30b4-48e9-945b-d3b5c22f7e5f",
+            "e26b2182-20c3-446f-b2ee-4f4a9e9a57ea",
+            "4a448b55-3953-40e6-aa26-c06635f7d138"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 146179,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.0"
+    }
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 9,
+    "passes": 4,
+    "pending": 0,
+    "failures": 5,
+    "start": "2025-09-29T22:34:10.838Z",
+    "end": "2025-09-29T22:35:37.034Z",
+    "duration": 86196,
+    "testsRegistered": 9,
+    "passPercent": 44.44444444444444,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "7b35de2f-a654-468f-b61b-027e52de8bcf",
+      "title": "",
+      "fullFile": "cypress\\e2e\\proje1\\sepetyonetim.cy.js",
+      "file": "cypress\\e2e\\proje1\\sepetyonetim.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "11196aad-a1d3-42c7-988c-61daa439d62b",
+          "title": "US04 – Sepet Yönetimi ve Kontrolü",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "tc01 urunu sepete at ve Sepete erişim sagla",
+              "fullTitle": "US04 – Sepet Yönetimi ve Kontrolü tc01 urunu sepete at ve Sepete erişim sagla",
+              "timedOut": null,
+              "duration": 15750,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('body').then($body => {\n  if ($body.find('.ccp---nb-interstitial-overlay').length > 0) {\n    cy.get('.ccp---nb-interstitial-overlay').invoke('remove');\n  }\n});\ncy.get(\"#product-title-5055583231\").should(\"be.visible\").click({\n  force: true\n});\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('#addToCartBtn').click();\ncy.get('#cart-popup-go-cart').click();\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('.block-title > span').should(\"be.visible\");\nit('tc1.1 Ürün toplamı ile genel toplam eşit değil', () => {\n  cy.get('.col-4 > .d-none').invoke('uruntoplam').then(uruntoplam => {\n    cy.get('.fw-bold > .pr-0').invoke('geneltoplam').then(geneltoplam => {\n      expect(uruntoplam.trim()).not.to.equal(geneltoplam.trim());\n    });\n  });\n});\ncy.contains('Beyaz Leke 2 - Özgürlük');\ncy.contains('Aslı Arslan');\ncy.contains('İndigo Kitap');\ncy.contains('317,40 TL');\ncy.contains('529,00 TL');\ncy.contains('1');\ncy.contains('317,40 TL');",
+              "err": {},
+              "uuid": "25271784-69a8-485e-8064-d533eeca55d0",
+              "parentUUID": "11196aad-a1d3-42c7-988c-61daa439d62b",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc03  Sepet + Kargo = Genel Toplam olmalı",
+              "fullTitle": "US04 – Sepet Yönetimi ve Kontrolü tc03  Sepet + Kargo = Genel Toplam olmalı",
+              "timedOut": null,
+              "duration": 14902,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "const sepet = 317.40;\nconst kargo = 59.99;\nconst genel = 377.39;\nexpect(sepet + kargo).to.eq(genel);",
+              "err": {},
+              "uuid": "0fdc6b46-d173-41c4-8811-24c9ded9cb35",
+              "parentUUID": "11196aad-a1d3-42c7-988c-61daa439d62b",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc04 Adet artırıldığında adet ve fiyatlar güncellenmeli",
+              "fullTitle": "US04 – Sepet Yönetimi ve Kontrolü tc04 Adet artırıldığında adet ve fiyatlar güncellenmeli",
+              "timedOut": null,
+              "duration": 8913,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "// 1. Başlangıç adetini kontrol et (örnekte 2 olarak görünüyor)\ncy.get('#qtyHeaderCart5055580').should('have.text', '2');\n// 2. Ürün fiyatını kontrol et (tek ürün için)\ncy.get('.price-sell > strong') // \"343,85 TL\"\n.invoke('text').then(text => {\n  const fiyat = parseFloat(text.replace(',', '.').replace(' TL', ''));\n  // 3. '+' butonuna tıkla\n  cy.get('.ti-plus').click();\n  // 4. Yeni adet değeri 3 olmalı\n  // 5. Ürün fiyatı 343,85 TL × 3 = 1031,55 TL olmalı\n  const yeniFiyat = (fiyat * 3).toFixed(2).replace('.', ',');\n  cy.get('.fw-black > .text-right').should('contain', `${yeniFiyat} TL`);\n  // 6. Genel toplam güncellenmeli\n  cy.get('.fw-bold > .text-right').should('contain', `${yeniFiyat} TL`);\n});",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `#qtyHeaderCart5055580`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `#qtyHeaderCart5055580`, but never found it.\n    at Context.eval (webpack://proje-kitapsepeti/./cypress/e2e/proje1/sepetyonetim.cy.js:74:35)",
+                "diff": null
+              },
+              "uuid": "b846f03b-2ad0-4de7-ae82-c37dedfd841d",
+              "parentUUID": "11196aad-a1d3-42c7-988c-61daa439d62b",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc05  Sil ikonuna tiklanabilirlik",
+              "fullTitle": "US04 – Sepet Yönetimi ve Kontrolü tc05  Sil ikonuna tiklanabilirlik",
+              "timedOut": null,
+              "duration": 8703,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('a.cart-item-delete[data-pid=\"1\"]').click({\n  force: true\n}); //hata veriyor bu satır\ncy.contains('Silmek istediğinize emin misiniz?').should(\"be.visible\");\ncy.get('.t-popconfirm-buttons > .btn-light').click({\n  force: true\n});",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `a.cart-item-delete[data-pid=\"1\"]`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `a.cart-item-delete[data-pid=\"1\"]`, but never found it.\n    at Context.eval (webpack://proje-kitapsepeti/./cypress/e2e/proje1/sepetyonetim.cy.js:102:5)",
+                "diff": null
+              },
+              "uuid": "101347b3-56ba-4202-99c6-b7cd5cfc4695",
+              "parentUUID": "11196aad-a1d3-42c7-988c-61daa439d62b",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc06 sepeti temizle butonuna tiklanabilirlik",
+              "fullTitle": "US04 – Sepet Yönetimi ve Kontrolü tc06 sepeti temizle butonuna tiklanabilirlik",
+              "timedOut": null,
+              "duration": 9565,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('.btn btn-sm btn-light border-light text-body d-flex align-items-center').should(\"be.visible\").click();",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.btn btn-sm btn-light border-light text-body d-flex align-items-center`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `.btn btn-sm btn-light border-light text-body d-flex align-items-center`, but never found it.\n    at Context.eval (webpack://proje-kitapsepeti/./cypress/e2e/proje1/sepetyonetim.cy.js:115:85)",
+                "diff": null
+              },
+              "uuid": "5ee1a00c-09cd-4465-903b-17469e5f35ff",
+              "parentUUID": "11196aad-a1d3-42c7-988c-61daa439d62b",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc07 Sepet boş olduğunda doğru mesaj ve buton görüntülenmeli",
+              "fullTitle": "US04 – Sepet Yönetimi ve Kontrolü tc07 Sepet boş olduğunda doğru mesaj ve buton görüntülenmeli",
+              "timedOut": null,
+              "duration": 6678,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "it('Sepet boş olduğunda doğru mesaj ve buton görünmeli', () => {\n  // 1. Sepet sayfasına git\n  cy.visit('/sepet'); // URL'yi projenize göre güncelleyin\n  // 2. Sayfanın yüklenmesini bekle (isteğe bağlı ama faydalı)\n  cy.wait(1000); // geçici bir bekleme süresi\n  // 3. Mesajın sayfada görünüp görünmediğini kontrol et\n  cy.contains('Sepetinizde Ürün Bulunmamaktadır', {\n    timeout: 10000\n  }).should(\"be.visible\");\n  // 4. \"Alışverişe Devam Et\" butonunun görünür olduğunu kontrol et\n  cy.contains('Alışverişe Devam Et').should(\"be.visible\");\n});",
+              "err": {},
+              "uuid": "31a6edb7-1d92-4daf-ac77-b914c18284d2",
+              "parentUUID": "11196aad-a1d3-42c7-988c-61daa439d62b",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc08  Satın alma butonuna tiklanabilirlik",
+              "fullTitle": "US04 – Sepet Yönetimi ve Kontrolü tc08  Satın alma butonuna tiklanabilirlik",
+              "timedOut": null,
+              "duration": 8452,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('[aria-label=\"4 / 19\"] > .bg-white > .product-detail-card > .p-1 > .product-price-wrapper > .fw-regular > .product-price').click({\n  force: true\n});\ncy.get('#cart-popup-continue-shopping').should(\"be.visible\").click();",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `#cart-popup-continue-shopping`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `#cart-popup-continue-shopping`, but never found it.\n    at Context.eval (webpack://proje-kitapsepeti/./cypress/e2e/proje1/sepetyonetim.cy.js:142:44)",
+                "diff": null
+              },
+              "uuid": "6769538d-7c19-4a98-b733-e4b4185685a7",
+              "parentUUID": "11196aad-a1d3-42c7-988c-61daa439d62b",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc09 urun detay ",
+              "fullTitle": "US04 – Sepet Yönetimi ve Kontrolü tc09 urun detay ",
+              "timedOut": null,
+              "duration": 7209,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get(\"a[href='/martin-eden-92506']\").first().click({\n  force: true\n});\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');\ncy.get('#addToCartBtn').click();\ncy.get('#cart-popup-go-cart').click();",
+              "err": {},
+              "uuid": "241a18f9-b004-4341-a2fd-6275d205b881",
+              "parentUUID": "11196aad-a1d3-42c7-988c-61daa439d62b",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "tc10",
+              "fullTitle": "US04 – Sepet Yönetimi ve Kontrolü tc10",
+              "timedOut": null,
+              "duration": 5227,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('[aria-label=\"4 / 19\"] > .bg-white > .product-detail-card > .p-1 > .product-price-wrapper > .fw-regular').click({\n  force: true\n});\ncy.get('a.w-100.btn').click().should(\"be.visible\").click({\n  force: true\n});\ncy.get('.ccp---nb-interstitial-overlay').invoke('remove');",
+              "err": {
+                "message": "CypressError: `cy.click()` failed because the page updated as a result of this command, but you tried to continue the command chain. The subject is no longer attached to the DOM, and Cypress cannot requery the page after commands such as `cy.click()`.\n\nCommon situations why this happens:\n  - Your JS framework re-rendered asynchronously\n  - Your app code reacted to an event firing and removed the element\n\nYou can typically solve this by breaking up a chain. For example, rewrite:\n\n> `cy.get('button').click().should('have.class', 'active')`\n\nto\n\n> `cy.get('button').as('btn').click()`\n> `cy.get('@btn').should('have.class', 'active')`\n\nhttps://on.cypress.io/element-has-detached-from-dom",
+                "estack": "CypressError: `cy.click()` failed because the page updated as a result of this command, but you tried to continue the command chain. The subject is no longer attached to the DOM, and Cypress cannot requery the page after commands such as `cy.click()`.\n\nCommon situations why this happens:\n  - Your JS framework re-rendered asynchronously\n  - Your app code reacted to an event firing and removed the element\n\nYou can typically solve this by breaking up a chain. For example, rewrite:\n\n> `cy.get('button').click().should('have.class', 'active')`\n\nto\n\n> `cy.get('button').as('btn').click()`\n> `cy.get('@btn').should('have.class', 'active')`\n\nhttps://on.cypress.io/element-has-detached-from-dom\n    at isAttached (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:148456:58)\n    at validateType (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:148326:9)\n    at Object.isType (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:148361:7)\n    at $Cy.pushSubject (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:142035:22)\n    at wrapped (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:141595:19)\n    at <unknown> (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:147532:15)\n    at tryCatcher (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:1671:18)\n    at _drainQueueStep (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:2377:12)\n    at _drainQueue (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:2370:9)\n    at Async._drainQueues (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:2386:5)\n    at Async.drainQueues (https://www.kitapsepeti.com/__cypress/runner/cypress_runner.js:2256:14)",
+                "diff": null
+              },
+              "uuid": "29716e2d-46d8-4d9e-8ec6-5305af67e93b",
+              "parentUUID": "11196aad-a1d3-42c7-988c-61daa439d62b",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "25271784-69a8-485e-8064-d533eeca55d0",
+            "0fdc6b46-d173-41c4-8811-24c9ded9cb35",
+            "31a6edb7-1d92-4daf-ac77-b914c18284d2",
+            "241a18f9-b004-4341-a2fd-6275d205b881"
+          ],
+          "failures": [
+            "b846f03b-2ad0-4de7-ae82-c37dedfd841d",
+            "101347b3-56ba-4202-99c6-b7cd5cfc4695",
+            "5ee1a00c-09cd-4465-903b-17469e5f35ff",
+            "6769538d-7c19-4a98-b733-e4b4185685a7",
+            "29716e2d-46d8-4d9e-8ec6-5305af67e93b"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 85399,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.0"
+    }
+  }
+}
